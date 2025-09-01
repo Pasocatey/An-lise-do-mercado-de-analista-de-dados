@@ -1,2 +1,1 @@
-# An-lise-do-mercado-de-analista-de-dados
-Análise do mercado de analista de dados - PDF
+[Trabalho pesquisa - Analista de Dados.pdf](https://github.com/user-attachments/files/22083651/Trabalho.pesquisa.-.Analista.de.Dados.pdf)
